@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="tr">
+<meta charset="utf-8">
+<script>
+  const u = new URLSearchParams(location.search).get("u");
+  if (u) location.href = decodeURIComponent(u);
+  else document.write("❌ Eksik link parametresi!");
+</script>
+</html>
